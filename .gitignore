@@ -1,0 +1,17 @@
+# Virtual environments
+.env/
+.venv/
+venv/
+
+# Dataset (AFHQ is ~696 MB — download separately into data/afhq/)
+data/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
